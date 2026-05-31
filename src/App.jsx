@@ -44,7 +44,7 @@ const DATA = {
     "Software Engineer with a strong foundation in Python, Django, MySQL, and React.js. Experienced in building full-stack web applications with secure authentication, database design, and responsive user interfaces.",
   skills: {
     Languages: ["Python", "JavaScript", "SQL", "HTML5", "CSS3"],
-    "Frameworks & Libraries": ["Django", "Django REST Framework", "React JS", "Pandas", "NumPy", "Bootstrap"],
+    "Frameworks & Libraries": ["Django", "Django REST Framework", "React JS", "Pandas", "NumPy", "Bootstrap", "Node JS"],
     Databases: ["MySQL", "SQLite"],
     "Tools & Tech": ["Git/GitHub", "VS Code", "Jupyter Notebook", "MySQL Workbench"],
     Competencies: ["Full Stack Dev", "MVT Architecture", "REST APIs", "RBAC", "Agile/Scrum"],
